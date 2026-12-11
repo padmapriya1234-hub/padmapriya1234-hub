@@ -12,9 +12,6 @@
 # 💜 PADMAPRIYA VARADHARAJAN
 
 ### AI & DATA SCIENCE DEVELOPER
-<div align="center">
-  <img src="./padmapriya-curtain-intro.gif"
-       width="100%"
        alt="Padmapriya - AI & Data Science Developer"/>
 </div>
 
