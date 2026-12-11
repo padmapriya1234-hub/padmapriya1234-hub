@@ -2,6 +2,11 @@
 
 <img src="assets/github-banner.png" alt="Padmapriya - AI & Data Science Developer" width="100%" />
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B56BFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Padmapriya+%F0%9F%91%8B;AI+%26+Data+Science+Developer;Machine+Learning+Enthusiast;Building+Creative+Projects+%F0%9F%9A%80" />
+</p>
+
+
 # Hi, I'm Padmapriya! 👋
 
 ### B.Tech Artificial Intelligence & Data Science Student | Aspiring AI/ML Developer
