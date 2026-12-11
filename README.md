@@ -1,9 +1,3 @@
-<div align="center">
-  <img src="padmapriya-curtain-intro.gif"
-       width="100%"
-       alt="Hi, I'm Padmapriya - AI & Data Science Developer"/>
-</div>
-
 <br/>
 
 <!-- ========================================= -->
@@ -15,7 +9,11 @@
 # 💜 PADMAPRIYA VARADHARAJAN
 
 ### AI & DATA SCIENCE DEVELOPER
-
+<div align="center">
+  <img src="./padmapriya-curtain-intro.gif"
+       width="100%"
+       alt="Padmapriya - AI & Data Science Developer"/>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B56BFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Padmapriya+%F0%9F%91%8B;AI+%26+Data+Science+Student;Aspiring+AI%2FML+Developer;Building+Creative+Projects+%F0%9F%9A%80" />
 
