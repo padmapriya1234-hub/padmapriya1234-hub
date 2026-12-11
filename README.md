@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="padmapriya-curtain-intro.gif"
+       width="100%"
+       alt="Hi, I'm Padmapriya - AI & Data Science Developer"/>
+</div>
+
+<br/>
 
 <!-- ========================================= -->
 <!-- PADMAPRIYA - GITHUB PROFILE README        -->
