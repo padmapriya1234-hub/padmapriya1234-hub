@@ -16,7 +16,6 @@
 
 ### AI & DATA SCIENCE DEVELOPER
 
-<img src="github-banner.png" width="100%" alt="Purple Neon Developer Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B56BFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Padmapriya+%F0%9F%91%8B;AI+%26+Data+Science+Student;Aspiring+AI%2FML+Developer;Building+Creative+Projects+%F0%9F%9A%80" />
 
