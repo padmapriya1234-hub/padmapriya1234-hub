@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="./padmapriya-curtain-intro.gif" width="100%" alt="Padmapriya Intro"/>
+</div>
 <br/>
 
 <!-- ========================================= -->
